@@ -1,0 +1,6 @@
+{
+  "name": "UE4.27 Bench",
+  "description": "Manual project builder, code & config generator, error troubleshooter, and step-by-step assistant tailored strictly for Unreal Engine 4.27.2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
